@@ -34,6 +34,7 @@ jobs:
       - name: Generate and archive weekly digests
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
           SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
           # No SendGrid / SMTP secrets needed anymore. We publish instead of emailing.
         run: |
@@ -86,6 +87,10 @@ jobs:
                 cp digest.html "${dest}"
               else
                 failed=1
+                if [ -f "${dest}" ]; then
+                  echo "Keeping existing digest after download failure: ${dest}"
+                  continue
+                fi
                 cat > "${dest}" <<EOF
           <!doctype html>
           <html lang="en">
@@ -135,6 +140,8 @@ jobs:
         if: always()
         run: |
           if [ -f .digest_generation_failed ]; then
+            echo "## Digest update failed" >> "$GITHUB_STEP_SUMMARY"
+            echo "A paper source could not be downloaded. Existing digests were preserved. Check the generation step above." >> "$GITHUB_STEP_SUMMARY"
             echo "One or more digest configs failed. Any successful digests were still published."
             exit 1
           fi

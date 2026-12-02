@@ -199,6 +199,8 @@ def _get_arxiv_response(params: dict) -> requests.Response:
             return response
         except requests.exceptions.RequestException as exc:
             last_error = exc
+            if getattr(exc.response, "status_code", None) == 403:
+                break
             if attempt == ARXIV_RETRY_ATTEMPTS:
                 break
             wait_seconds = ARXIV_RETRY_BACKOFF_SECONDS[
@@ -253,6 +255,61 @@ def _get_crossref_response(params: dict) -> requests.Response:
 
 
 def fetch_recent_papers(
+    category_codes, cutoff, end_cutoff=None, max_results_per_cat=200,
+):
+    try:
+        return _fetch_arxiv_papers(category_codes, cutoff, end_cutoff, max_results_per_cat)
+    except RuntimeError as exc:
+        print(f"arXiv unavailable; using OpenAlex metadata: {exc}", file=sys.stderr)
+        return fetch_openalex_papers(category_codes, cutoff, end_cutoff)
+
+
+def fetch_openalex_papers(category_codes, cutoff, end_cutoff):
+    end = (end_cutoff or datetime.now(timezone.utc)) - timedelta(seconds=1)
+    query = "quantum optics photonics" if category_codes == ["quant-ph"] else "optics photonics lithium niobate"
+    params = {
+        "filter": f"primary_location.source.id:S4306400194,from_publication_date:{cutoff.date()},to_publication_date:{end.date()}",
+        "search": query,
+        "per_page": 100,
+        "page": 1,
+    }
+    api_key = os.environ.get("OPENALEX_API_KEY", "").strip()
+    if api_key:
+        params["api_key"] = api_key
+    papers = {}
+    while True:
+        response = requests.get("https://api.openalex.org/works", params=params, timeout=(10, 60))
+        response.raise_for_status()
+        data = response.json()
+        results = data.get("results", [])
+        for work in results:
+            locations = work.get("locations", [])
+            urls = [loc.get("landing_page_url") or "" for loc in locations]
+            match = next((re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})(?:v\d+)?", url) for url in urls if re.search(r"arxiv\.org/(?:abs|pdf)/(\d{4}\.\d{4,5})", url)), None)
+            if not match:
+                continue
+            paper_id = match.group(1)
+            inverted = work.get("abstract_inverted_index") or {}
+            words = {position: word for word, positions in inverted.items() for position in positions}
+            summary = " ".join(words[p] for p in sorted(words))
+            papers[paper_id] = Paper(
+                arxiv_id=paper_id, title=work.get("title") or "Untitled",
+                authors=[a.get("author", {}).get("display_name", "") for a in work.get("authorships", [])],
+                summary=summary, categories=["OpenAlex fallback; category not verified"],
+                published=datetime.fromisoformat(work["publication_date"]).replace(tzinfo=timezone.utc),
+                abs_url=f"https://arxiv.org/abs/{paper_id}", pdf_url=f"https://arxiv.org/pdf/{paper_id}",
+                venue="OpenAlex fallback metadata",
+            )
+        if not results or len(results) < 100:
+            break
+        params["page"] += 1
+        time.sleep(1)
+    if not papers:
+        raise RuntimeError("OpenAlex fallback returned no matching arXiv records; refusing to publish an empty digest")
+    return sorted(papers.values(), key=lambda p: p.published, reverse=True)
+
+
+def _fetch_arxiv_papers(
     category_codes: List[str],
     cutoff: datetime,
     end_cutoff: Optional[datetime] = None,
