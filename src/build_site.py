@@ -143,7 +143,7 @@ def main():
         if not m:
             continue
         d = date.fromisoformat(m.group(1))
-        if d >= WEEKLY_ROLLOUT and (d.weekday() != 0 or not is_weekly_digest(f)):
+        if d >= WEEKLY_ROLLOUT and not is_weekly_digest(f):
             continue
         by_date[m.group(1)].append(f)
 
