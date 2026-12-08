@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Weekly reading notes</title>
+
+<style>
+  body { font-family: Georgia, serif; max-width: 1180px; margin: 2rem auto; padding: 0 1rem; color: #1c1c1c; background: #f7f7f5; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  h3 { font-family: Helvetica, Arial, sans-serif; font-size: 0.95rem; margin: 0 0 0.8rem; color: #333; }
+  h3 span { color: #777; font-weight: 400; }
+  a { color: #245c7a; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .digest-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; margin-top: 1rem; }
+  .source-column { min-width: 0; }
+  .paper-card { margin: 0 0 0.85rem; padding: 0.8rem; border: 1px solid #d8d8d2; border-radius: 8px; background: #fff; line-height: 1.45; overflow-wrap: anywhere; }
+  .paper-title { font-size: 1rem; line-height: 1.35; margin-bottom: 0.25rem; }
+  .source-published .paper-card { border-left: 4px solid #4a8e9f; }
+  .source-arxiv .paper-card { border-left: 4px solid #8b8f73; }
+  @media (max-width: 860px) {
+    body { margin-top: 1rem; }
+    .digest-grid { grid-template-columns: 1fr; }
+  }
+</style>
+
+
+<style>
+  #password-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    background: #f7f7f4;
+    color: #1c1c1c;
+    padding: 1rem;
+  }
+  #password-gate form {
+    width: min(100%, 22rem);
+    border: 1px solid #d8d8d2;
+    background: #fff;
+    padding: 1rem;
+  }
+  #password-gate label {
+    display: block;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 0.8rem;
+    margin-bottom: 0.35rem;
+    color: #555;
+  }
+  #password-gate input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.55rem;
+    border: 1px solid #bbb;
+    font: inherit;
+  }
+  #password-gate button {
+    margin-top: 0.7rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #333;
+    background: #222;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+  #password-error {
+    min-height: 1.2rem;
+    margin: 0.6rem 0 0;
+    color: #9b1c1c;
+    font-size: 0.9rem;
+  }
+</style>
+<script>
+  window.READING_NOTES_PASSWORD_HASH = "51c4a2fa06c7e102dcdf4b2726e06eec11155a02dcbbf45adcc2bae4b5dc3c71";
+</script>
+
+</head>
+<body>
+
+<div id="password-gate">
+  <form id="password-form">
+    <label for="site-password">Password</label>
+    <input id="site-password" type="password" autocomplete="current-password" autofocus>
+    <button type="submit">Enter</button>
+    <p id="password-error" aria-live="polite"></p>
+  </form>
+</div>
+<main id="protected-content" hidden>
+
+<h1>Personalized Research Digest</h1>
+<h2>config_quantum.yaml</h2><div><i>Showing papers published from 2026-11-30 through 2026-12-06 UTC. Base threshold = 7.</i></div><div class='digest-grid'><section class='source-column source-arxiv'><h3>arXiv preprints <span>2</span></h3><article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.08214.pdf'>Waveguide-integrated NbTiN single-photon detector with a 1.78 ns reset time at 532 nm</a></div><div><b>Authors:</b> Amir Targholizadeh, Saraswati Behera, Aswini K. Pattanayak, Kristina Malinowski, Jagi Rout, Holland K. Frieling, Benjamin E. C. Koltenbah, Harry A. Atwater, Pankaj K. Jha</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> quant-ph, physics.app-ph, physics.optics</div><div><b>Relevance:</b> 8/10</div><div><b>Why:</b> The development of a waveguide-integrated single-photon detector is relevant to the user&#x27;s work on integrated photonics and photon detection.</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.08214'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.06832.pdf'>Optimal Control of Spin Qubit Shuttling in Silicon Devices</a></div><div><b>Authors:</b> Xiao-Yu Dong, Jun-Wei Luo, Wen-Long Ma</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> quant-ph</div><div><b>Relevance:</b> 8/10</div><div><b>Why:</b> The paper discusses optimal control of spin qubit shuttling in silicon devices, which is highly relevant to the user&#x27;s interests in quantum information.</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.06832'>Abstract page</a></div></article></section>
+<section class='source-column source-published'><h3>Published papers <span>9</span></h3><article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1038/s41377-026-02517-w'>Visible dual-comb spectroscopy across more than 100 THz with lithium niobate nanophotonic waveguides</a></div><div><b>Authors:</b> Carter Mashburn, Kristina F. Chang, Michael J. Wahl, Mathieu Walsh, Daniel I. Herman, Matthew Heyrich, Tsung-Han Wu, Nazanin Hoghooghi, Ryoto Sekine, Luis Ledezma, Emily Jerris, Alireza Marandi, Jérôme Genest, Scott A. Diddams</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Light: Science &amp;amp; Applications</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Light: Science &amp;amp; Applications</div><div><b>Relevance:</b> 10/10</div><div><b>Why:</b> This paper directly addresses the use of lithium niobate nanophotonic waveguides for high-resolution spectroscopy, which is highly relevant to integrated quantum photonics and device-level applications.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1038/s41377-026-02517-w'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/josab.612405'>High-performance thin-film lithium niobate modulator: a slot-waveguide approach with electric field reconfiguration and differential signaling</a></div><div><b>Authors:</b> Junwei Zhang, Yulin Hu, Xiaodong Liang, Xiao Qin, Zhengyang Li, Yiheng Rao, Lin Lv, Li Tao, Wenqiang Ding, Houzhao Wan, Hao Wang</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Journal of the Optical Society of America B</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Journal of the Optical Society of America B</div><div><b>Relevance:</b> 9/10</div><div><b>Why:</b> The development of a high-performance thin-film lithium niobate modulator is directly applicable to integrated photonics and electro-optic devices, making it very relevant to the user&#x27;s research.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/josab.612405'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1038/s41565-026-02319-6'>Distributing entanglement between semiconductor qubit registers using a shared-control shuttling link</a></div><div><b>Authors:</b> Zarije Ademi, Marion Bassi, Cécile X. Yu, Stefan D. Oosterhout, Yuta Matsumoto, Sander L. de Snoo, Amir Sammak, Lieven M. K. Vandersypen, Giordano Scappucci, Corentin Déprez, Menno Veldhorst</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Nature Nanotechnology</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Nature Nanotechnology</div><div><b>Relevance:</b> 9/10</div><div><b>Why:</b> The paper discusses distributing entanglement between semiconductor qubit registers, which is highly relevant to the user&#x27;s interests in quantum networking.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1038/s41565-026-02319-6'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/oe.597261'>Two-tone tomography: phase sensitive characterization of a coherent frequency conversion device by spectral interferometry</a></div><div><b>Authors:</b> Mateusz J Olszewski, Kasper Hecht Alexander, Michael T. M. Woodley, Leah R. Murphy, Peter J. Mosley, Alex O. C. Davis</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Express</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Optics Express</div><div><b>Relevance:</b> 8/10</div><div><b>Why:</b> The introduction of a phase-sensitive characterization technique for quantum frequency conversion devices is relevant to the user&#x27;s interests in frequency conversion and characterization.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/oe.597261'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/ol.612490'>Self-referenced dual-wavelength microlaser for probing molecular uptake in single living cells</a></div><div><b>Authors:</b> Jiahui Zhang, Yujiao Zhu, Jinsong Lu, Yiqian Fu, Pu Wang, Xiu-Hong Wang</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Letters</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Optics Letters</div><div><b>Relevance:</b> 8/10</div><div><b>Why:</b> The development of a dual-wavelength microlaser for probing molecular uptake in living cells has potential applications in integrated photonics and sensing.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/ol.612490'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/oe.599268'>Inverse designed light coupler for hybrid integrations between the conventional optical and valley-dependent topological waveguides in silicon photonic circuits</a></div><div><b>Authors:</b> Congtao Yang, Jingyu Zhang, Xiumin Song, Zijian Cheng, Tong Zhang, Zhaozhou Nie, Zhiqun Ge, Fengyuan Shi, Zhipeng Qi</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Express</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Optics Express</div><div><b>Relevance:</b> 8/10</div><div><b>Why:</b> The paper discusses a light coupler for hybrid integrations in silicon photonic circuits, which is relevant to the user&#x27;s work in integrated photonics.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/oe.599268'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/oe.619112'>Dispersion control in micromechanical evanescent optical modulators</a></div><div><b>Authors:</b> Karl Johnson, John Hong, Tallis Chang, Sean C. Andrews, Jean Huang, Leilani Ferguson, Liam McCue, Edward Chan, Bing Wen, Noah A. Rubin, Yeshaiahu Fainman</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Express</div><div><b>Published:</b> 2026-12-03</div><div><b>Categories:</b> Optics Express</div><div><b>Relevance:</b> 7/10</div><div><b>Why:</b> The paper discusses dispersion control in MEMS modulators, which is relevant to the user&#x27;s interests in optical modulators.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/oe.619112'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1126/sciadv.ady1529'>High-throughput antibody screening with high-quality factor nanophotonics and bioprinting</a></div><div><b>Authors:</b> Sajjad Abdollahramezani, Darrell Omo-Lamai, Gerlof P. Bosman, Omid Hemmatyar, Sahil Dagli, Varun Dolia, Kai Chang, Nicholas A. Güsken, Hamish Carr Delgado, Geert-Jan Boons, Mark L. Brongersma, Fareeha Safir, Charles DeBoer, Butrus T. Khuri-Yakub, Parivash Moradifar, Jennifer Dionne</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Science Advances</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Science Advances</div><div><b>Relevance:</b> 7/10</div><div><b>Why:</b> The paper discusses high-throughput antibody screening using nanophotonics, which is relevant to integrated photonics applications.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1126/sciadv.ady1529'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/ol.616197'>Ultra-broadband silicon nitride SWG-MMI coupler based on the vertical-slot waveguide</a></div><div><b>Authors:</b> Shuai Lin, Jinjie Zeng, Jieyang Wang, Jiaqi Li, Jiaqing Li, Siyuan Yu, Shuqing Lin, Yanfeng Zhang</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Letters</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Optics Letters</div><div><b>Relevance:</b> 7/10</div><div><b>Why:</b> The paper discusses an ultra-broadband coupler for silicon nitride, which is relevant to the user&#x27;s interests in integrated photonics.</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/ol.616197'>Abstract page</a></div></article></section></div>
+
+</main>
+<script>
+  (function () {
+    const expectedHash = window.READING_NOTES_PASSWORD_HASH || "";
+    const gate = document.getElementById("password-gate");
+    const content = document.getElementById("protected-content");
+    const form = document.getElementById("password-form");
+    const input = document.getElementById("site-password");
+    const error = document.getElementById("password-error");
+
+    async function sha256(value) {
+      const bytes = new TextEncoder().encode(value);
+      const digest = await crypto.subtle.digest("SHA-256", bytes);
+      return Array.from(new Uint8Array(digest))
+        .map((byte) => byte.toString(16).padStart(2, "0"))
+        .join("");
+    }
+
+    function unlock() {
+      gate.remove();
+      content.hidden = false;
+    }
+
+    if (localStorage.getItem("reading-notes-unlocked") === expectedHash) {
+      unlock();
+      return;
+    }
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      const enteredHash = await sha256(input.value);
+      if (enteredHash === expectedHash) {
+        localStorage.setItem("reading-notes-unlocked", expectedHash);
+        unlock();
+      } else {
+        error.textContent = "Wrong password.";
+        input.select();
+      }
+    });
+  }());
+</script>
+
+</body></html>

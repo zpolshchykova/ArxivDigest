@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Weekly reading notes</title>
+
+<style>
+  body { font-family: Georgia, serif; max-width: 1180px; margin: 2rem auto; padding: 0 1rem; color: #1c1c1c; background: #f7f7f5; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  h3 { font-family: Helvetica, Arial, sans-serif; font-size: 0.95rem; margin: 0 0 0.8rem; color: #333; }
+  h3 span { color: #777; font-weight: 400; }
+  a { color: #245c7a; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .digest-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; margin-top: 1rem; }
+  .source-column { min-width: 0; }
+  .paper-card { margin: 0 0 0.85rem; padding: 0.8rem; border: 1px solid #d8d8d2; border-radius: 8px; background: #fff; line-height: 1.45; overflow-wrap: anywhere; }
+  .paper-title { font-size: 1rem; line-height: 1.35; margin-bottom: 0.25rem; }
+  .source-published .paper-card { border-left: 4px solid #4a8e9f; }
+  .source-arxiv .paper-card { border-left: 4px solid #8b8f73; }
+  @media (max-width: 860px) {
+    body { margin-top: 1rem; }
+    .digest-grid { grid-template-columns: 1fr; }
+  }
+</style>
+
+
+<style>
+  #password-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    background: #f7f7f4;
+    color: #1c1c1c;
+    padding: 1rem;
+  }
+  #password-gate form {
+    width: min(100%, 22rem);
+    border: 1px solid #d8d8d2;
+    background: #fff;
+    padding: 1rem;
+  }
+  #password-gate label {
+    display: block;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 0.8rem;
+    margin-bottom: 0.35rem;
+    color: #555;
+  }
+  #password-gate input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.55rem;
+    border: 1px solid #bbb;
+    font: inherit;
+  }
+  #password-gate button {
+    margin-top: 0.7rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #333;
+    background: #222;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+  #password-error {
+    min-height: 1.2rem;
+    margin: 0.6rem 0 0;
+    color: #9b1c1c;
+    font-size: 0.9rem;
+  }
+</style>
+<script>
+  window.READING_NOTES_PASSWORD_HASH = "51c4a2fa06c7e102dcdf4b2726e06eec11155a02dcbbf45adcc2bae4b5dc3c71";
+</script>
+
+</head>
+<body>
+
+<div id="password-gate">
+  <form id="password-form">
+    <label for="site-password">Password</label>
+    <input id="site-password" type="password" autocomplete="current-password" autofocus>
+    <button type="submit">Enter</button>
+    <p id="password-error" aria-live="polite"></p>
+  </form>
+</div>
+<main id="protected-content" hidden>
+
+<h1>Personalized Research Digest</h1>
+<h2>config_physics.yaml</h2><div><i>Showing papers published from 2026-11-30 through 2026-12-06 UTC. Base threshold = 7.</i></div><div style='margin-top:6px; color:#a00;'><b>No papers exceeded the relevance threshold (7) for this run. Showing 15 keyword-ranked papers instead.</b></div><div class='digest-grid'><section class='source-column source-arxiv'><h3>arXiv preprints <span>13</span></h3><article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.03555.pdf'>Fully cladded thin-film lithium niobate soliton microcombs for optical frequency division</a></div><div><b>Authors:</b> Min Wang, Chenyang Cao, Xinrui Luo, Zhenyu Xie, Hengwei Zhang, Zhen Li, Yiming Lei, Zeyu Luo, Zhendong Zhu, Cheng Wang, Qi-Fan Yang, Yaowen Hu</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-02</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.03555'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.02299.pdf'>Significant New Applications of AlGaN/Sapphire UV-A/UV-B/UV-C Photonic-and-Optoelectronic Integrated Circuit Chips</a></div><div><b>Authors:</b> Richard Soref</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-01</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.02299'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.04771.pdf'>Single-mode vacuum squeezing with an integrated photonic Fabry-Perot Bragg-grating microresonator</a></div><div><b>Authors:</b> Ruijian Wang, Yang Zhang, Chengdao Yu, Masoud Heidari Khouzani, Shadrach Sarpong, Steven Bowers, Olivier Pfister, Xu Yi, Mario Dagenais, Scott A. Diddams</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-03</div><div><b>Categories:</b> physics.optics, quant-ph</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.04771'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.01329.pdf'>Cryogenic Operation of a Micro-Transfer Printed Lithium Niobate Modulator</a></div><div><b>Authors:</b> Nina Zdravković, Jasper De Witte, Anja Ulrich, Margot Niels, Kevin Boon, Isaac Luntadila Lufungula, Danut-Valentin Dinu, Ewoud Vissers, Patrick Nenezic, Sofie Janssen, Sadhishkumar Balakrishnan, Suseendran Jayachandran, Gunther Roelkens, Maximilien Billet, Dries Van Thourhout, Bart Kuyken, Christian Haffner, Kasper Van Gasse</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-01</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.01329'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2611.40492.pdf'>Folded Periodically-Poled Thin-Film Lithium Niobate for Compact and Efficient Frequency Conversion</a></div><div><b>Authors:</b> Shengyuan Lu, C. J. Xin, Jiayu Yang, Andrea Cordaro, Yunxiang Song, Xinrui Zhu, Cornelis A. A. Franken, Letícia S. Magalhães, Matthew Yeh, Neil Sinclair, Amirhassan Shams-Ansari, Yaowen Hu, Marko Lončar</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-11-30</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2611.40492'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2611.40890.pdf'>Unlocking scalable manufacturing of high-performance integrated electro-optic circuits via substrate engineering</a></div><div><b>Authors:</b> Jiachen Cai, Junyin Zhang, Marcus Albrechtsen, Shuhang Zheng, Chengli Wang, Mengxin Lin, Xinru Ji, Yichi Zhang, Zheru Qiu, Xin Ou, Tobias J. Kippenberg</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-11-30</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2611.40890'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.07123.pdf'>Wavelength-addressable spontaneous symmetry breaking in an integrated silicon microring circuit</a></div><div><b>Authors:</b> Ruqi Shi, Geza Kurczveil, Thomas Van Vaerenbergh, Peter Bienstman</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.07123'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.07078.pdf'>Photonic-chip-enabled computational aberration correction for high-performance electron spectroscopy</a></div><div><b>Authors:</b> Chenyu Guo, Jian Li, Ting Lei, Peng Gao, Yujia Yang</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> physics.optics, physics.app-ph, quant-ph</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.07078'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.04133.pdf'>Event reconstruction of low-energy neutrino interactions in DUNE&#x27;s Far Detectors</a></div><div><b>Authors:</b> DUNE Collaboration, S. Abbaslu, F. Abd Alrahman, A. Abed Abud, R. Acciarri, M. A. Acero, M. R. Adames, G. Adamov, M. Adamowski, K. Adhikari, C. Adriano, K. Agudelo-Jaramillo, F. Akbar, F. Alemanno, N. S. Alex, L. Aliaga Soplin, A. Alqaisi, O. Alterkait, A. Alton, R. Alvarez, T. Alves, A. Aman, H. Amar, R. M. Amarinei, P. Amedo, E. P. M. Amorim, G. Anderson, D. Andrade Aldana, C. Andreopoulos, M. Andreotti, M. P. Andrews, M. Andriamirado, F. Andrianala, S. Andringa, A. Anilkumar, S. Ansarifard, D. Antic, A. Antonakis, T. Araya-Santander, L. Arellano, E. Arrieta Diaz, M. A. Arroyave, M. Artero Pons, B. Aryal, J. Asaadi, M. Ascencio, A. Ashkenazi, L. Asquith, M. Sajjad~Athar, E. Atkin, A. Aurisano, V. Aushev, D. Autiero, M. B. Azam, F. Azfar, J. J. Back, Y. Bae, I. Bagaturia, L. Bagby, H. Bagdu, D. Baigarashev, S. Balasubramanian, A. Balboni, P. Baldi, W. Baldini, J. Baldonedo, B. Baller, B. Bambah, F. Barao, T. Barbera, D. Barbu, G. Barenboim, P. \ Barham~Alzás, G. J. Barker, W. Barkhouse, E. Barlas Yucel, T. Baroncelli, G. Barr, W. Barrett, D. Barrow, J. L. Barrow, A. Basak, A. Basharina-Freshville, A. Bashyal, V. Basque, M. Bassani, D. Basu, L. Bathe-Peters, J. B. R. Battat, F. Battisti, J. Bautista, F. Bay, J. L. L. Bazo Alba, J. F. Beacom, E. Bechetoille, A. Beever, B. Behera, E. Belchior, B. Bell, G. Bell, G. Bellettini, V. Bellini, O. Beltramello, C. Benitez Montiel, D. Benjamin, A. Ben Porat, K. Benslama, F. Bento Neves, J. Berger, S. Berkman, J. Bernal, P. Bernardini, A. Bersani, E. Bertholet, E. Bertolini, S. Bertolucci, M. Betancourt, A. Betancur Rodríguez, Y. Bezawada, A. T. Bezerra, A. Bhat, V. Bhatnagar, M. Bhattacharjee, S. Bhattacharjee, M. Bhattacharya, S. Bhuller, B. Bhuyan, S. Biagi, J. Bian, K. Biery, B. Bilki, A. Binau, M. Bishai, A. Blake, A. Blanchet, F. D. Blaszczyk, G. C. Blazey, S. Blua, E. Blucher, A. Bodek, B. Bogart, J. Boissevain, T. Bolton, L. Bomben, M. Bonesini, C. Bonilla-Diaz, A. Booth, F. Boran, C. Borden, R. Borges Merlo, D. Borodulina, N. Bostan, G. Botogoske, B. Bottino, R. Bouet, J. Boza, B. Brahma, D. Brailsford, F. Bramati, A. Branca, A. Brandt, J. Bremer, S. J. Brice, S. Brickner, V. Brio, C. Brizzolari, C. Bromberg, J. Brooke, A. Bross, M. B. Brunetti, G. Buccino, N. Buchanan, H. Budd, J. Buergi, A. Bundock, D. Burgardt, S. Butchart, G. Caceres V., R. Calabrese, J. Calcutt, L. Calivers, S. Calvez, E. Calvo, D. A. Camargos, A. Caminata, A. F. Camino, W. Campanelli, A. Campani, N. Canci, J. Cap{ó}, I. Caracas, D. Caratelli, G. Carini, M. F. Carneiro, A. Carney, P. Carniti, H. Carranza, N. Carrara, A. Carter, E. Casarejos, D. Casazza, J. F. Casta{ñ}o Forero, F. A. Casta{ñ}o, R. Castillo Fernandez, C. Castromonte, E. Catano-Mur, C. Cattadori, F. Cavalier, F. Cavanna, S. Centro, G. Cerati, C. Cerna, A. Cervelli, A. Cervera Villanueva, J. Chakrani, M. Chalifour, C. Chang, A. Chappell, A. Chatterjee, B. Chauhan, C. Chavez Barajas, H. Chen, M. Chen, Q. Chen, W. C. Chen, Y. Chen, Z. Chen, D. Cherdack, S. S. Chhibra, F. Chiapponi, R. Chirco, K. Cho, S. Choate, G. Choi, D. Chokheli, O. Chow, B. Chowdhury, D. Christian, E. Church, M. F. Cicala, M. Cicerchia, V. Cicero, P. Clarke, J. Cleeve, G. Cline, A. G. Cocco, J. Collazo, J. Collot, H. Combs, J. M. Conrad, L. Conti, T. Contreras, M. Convery, S. Copello, P. Cova, C. Cox, L. Cremonesi, J. I. Crespo-Anadón, M. Crisler, E. Cristaldo, J. Crnkovic, G. Crone, R. Cross, A. Cudd, C. Cuesta, Y. Cui, F. Curciarello, D. Cussans, O. Dalager, W. Dallaway, R. D&#x27;Amico, H. da Motta, Z. A. Dar, R. Darby, L. Da Silva Peres, Q. David, G. S. Davies, S. Davini, C. Davis, J. Dawson, M. P. Decowski, A. de Gouvêa, P. C. De Holanda, P. De Jong, P. Del Amo Sanchez, G. De Lauretis, A. Delbart, M. Delgado, G. Delle Monache, N. Delmonte, G. De Matteis, J. R. T. de Mello Neto, A. P. A. De Mendonca, D. M. DeMuth, S. Dennis, C. Densham, P. Denton, G. W. Deptuch, V. De Romeri, J. P. Detje, K. Dhanmeher, R. Dharmapalan, M. Dias, A. Diaz, J. S. Díaz, F. D{\&#x27;ı}az, F. Di Capua, A. Di Domenico, S. Di Domizio, S. Di Falco, D. Di Ferdinando, L. Di Giulio, P. Ding, L. Di Noto, E. Diociaiuti, G. Di Sciascio, C. Distefano, R. Di Stefano, R. T. Diurba, M. Diwan, Z. Djurcic, K. Dobbs, S. Dolan, M. Dolce, M. J. Dolinski, D. Domenici, S. Donati, S. Doran, D. Douglas, F. Drielsma, D. J. Drobner, D. Duchesneau, K. Duffy, K. Dugas, P. Dunne, S. Durando, B. Dutta, J. Dutta, D. A. Dwyer, A. Dye, A. S. Dyshkant, S. Dytman, M. Eads, S. Edayath, J. Eisch, S. Elias, J. Ellis, W. Emark, P. Englezos, A. Ereditato, D. T. Ergonul, T. Erjavec, C. O. Escobar, J. J. Evans, E. Ewart, A. C. Ezeribe, K. Fahey, A. Falcone, C. Fang, M. Fani&#x27;, F. Fanomezana, D. Faragher, C. Farnese, Y. Farzan, J. Felix, Y. Feng, C. Ferrari, M. Ferreira da Silva, E. Fialova, L. Fields, P. Filip, A. Filkins, F. Filthaut, G. Fiorillo, M. Fiorini, N. F. Fiuza De Barros, A. Flather, S. Fogarty, W. Foreman, B. Fossing, J. Franc, K. Francis, D. Franco, J. Franklin, J. Freeman, A. Friedland, S. Fuess, I. K. Furic, K. Furman, A. P. Furmanski, R. Gaba, A. Gabrielli, A. M~Gago, F. Galizzi, H. Gallagher, M. Gallegos, M. Galli, N. Gallice, V. Galymov, E. Gamberini, T. Gamble, R. Gan, R. Gandhi, S. Ganguly, F. Gao, S. Gao, A. Garcia, D. Garcia-Gamez, M. Á. García-Peris, V. Garcia Pol, F. Gardim, S. Gardiner, P. Gauzzi, S. Gent, A. C. Germer, A. Ghosh, A. Ghosh, D. Gibin, I. Gil-Botella, A. Gioiosa, S. Giovannella, A. K. Giri, D. Gnani, O. Gogota, S. Gollapinni, K. Gollwitzer, R. A. Gomes, L. S. Gomez Fajardo, L. Gon{ç}alves, C. Gonzalez, D. Gonzalez-Diaz, J. Gonzalez-Santome, M. C. Goodman, S. Goswami, C. Gotti, J. Goudeau, C. Grace, E. Gramellini, R. Gran, E. Granados, P. Granger, C. Grant, D. R. Gratieri, P. Green, S. Greenberg, W. C. Griffith, K. Grzelak, L. Gu, W. Gu, M. Guarise, R. Guenette, D. Guffanti, A. Guglielmi, F. Y. Guo, A. Gupta, V. Gupta, G. Gurung, D. Gutierrez, P. Guzowski, M. M. Guzzo, S. Gwon, A. Habig, R. Hafeji, L. Hagaman, A. Hahn, J. Hakenmüller, A. Hambardzumyan, T. Hamernik, P. Hamilton, M. Handley, F. Happacher, B. Harris, D. A. Harris, L. Harris, A. L. Hart, J. Hartnell, T. Hartnett, T. Hasegawa, C. M. Hasnip, K. Hassinin, R. Hatcher, S. Hawkins, J. Hays, M. He, A. Heavey, K. M. Heeger, A. Heindel, J. Heise, K. Heller, P. Hellmuth, L. Henderson, A. Hergenhan, J. Hern{á}ndez, M. A. Hernandez Morquecho, K. Herner, V. Hewes, A. Higuera, K. Hildebrandt, A. Himmel, E. Hinkle, L. R. Hirsch, J. Ho, A. Holin, G. A. Horton-Smith, R. Hosokawa, T. Houdy, B. Howard, I. Hristova, M. S. Hronek, Y. Hua, J. Huang, R. G. Huang, X. Huang, N. Hughes, Z. Hulcher, A. Hussain, T. Huynh, N. Ilic, A. M. Iliescu, R. Illingworth, G. Ingratta, A. Ioannisian, M. Ismerio Oliveira, C. M. Jackson, A. Jacobi, V. Jain, C. James, E. James, R. James, S. Jana, W. Jang, B. Jargowsky, C. Jiang, J. Jiang, X. Jin, A. Jipa, J. H. Jo, A. M. Johnson, W. Johnson, C. Jollet, M. Joshi, S. Joshi, N. Jovancevic, M. Judah, C. K. Jung, K. Y. Jung, T. Junk, Y. Jwa, M. Kabirnezhad, A. C. Kaboth, I. Kadenko, O. Kalikulov, M. Kandemir, S. Kar, C. Karagianni, G. Karagiorgi, G. Karaman, A. Karcher, Y. Karyotakis, L. Kashur, A. Kauther, N. Kazaryan, L. Ke, E. Kearns, P. T. Keener, A. Kelly, K. J. Kelly, J. Kerby, D. Kereibay, Y. Kermaidic, W. Ketchum, S. H. Kettell, N. Khan, A. Khvedelidze, J. Kim, M. J. Kim, S. Kim, B. King, M. King, M. Kirby, A. Kish, J. Klein, J. Kleykamp, T. Kobilarcik, L. Koch, L. W. Koerner, D. H. Koh, K.</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-02</div><div><b>Categories:</b> hep-ex, physics.ins-det</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.04133'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.03946.pdf'>Modulation response of an integrated diode laser with narrowband intracavity feedback</a></div><div><b>Authors:</b> Anzal Memon, Peter van der Slot, Cristina Rimoldi, Mariangela Gioannini, Klaus Boller</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-02</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.03946'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.00392.pdf'>Tunable dispersion engineering in thin active region mid-IR QCL combs</a></div><div><b>Authors:</b> Zheheng Xu, Dominik Burghart Alvarez, Mithun Roy, Rongxing Tang, Sadhvikas Addamane, Gerhard Boehm, Mikhail A. Belkin, David Burghoff</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-11-30</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.00392'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.08214.pdf'>Waveguide-integrated NbTiN single-photon detector with a 1.78 ns reset time at 532 nm</a></div><div><b>Authors:</b> Amir Targholizadeh, Saraswati Behera, Aswini K. Pattanayak, Kristina Malinowski, Jagi Rout, Holland K. Frieling, Benjamin E. C. Koltenbah, Harry A. Atwater, Pankaj K. Jha</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> quant-ph, physics.app-ph, physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.08214'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.07112.pdf'>Germanium photodetectors with record-high bandwidth-efficiency product for O-band and C-band optical receivers</a></div><div><b>Authors:</b> Ting Xia, Yisheng Jin, Qifan Wang, Xiao Hu, Fengxin Yu, Baile Chen, Haiwen Cai, Wei Chu</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.07112'>Abstract page</a></div></article></section>
+<section class='source-column source-published'><h3>Published papers <span>2</span></h3><article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1038/s41377-026-02517-w'>Visible dual-comb spectroscopy across more than 100 THz with lithium niobate nanophotonic waveguides</a></div><div><b>Authors:</b> Carter Mashburn, Kristina F. Chang, Michael J. Wahl, Mathieu Walsh, Daniel I. Herman, Matthew Heyrich, Tsung-Han Wu, Nazanin Hoghooghi, Ryoto Sekine, Luis Ledezma, Emily Jerris, Alireza Marandi, Jérôme Genest, Scott A. Diddams</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Light: Science &amp;amp; Applications</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Light: Science &amp;amp; Applications</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1038/s41377-026-02517-w'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/josab.612405'>High-performance thin-film lithium niobate modulator: a slot-waveguide approach with electric field reconfiguration and differential signaling</a></div><div><b>Authors:</b> Junwei Zhang, Yulin Hu, Xiaodong Liang, Xiao Qin, Zhengyang Li, Yiheng Rao, Lin Lv, Li Tao, Wenqiang Ding, Houzhao Wan, Hao Wang</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Journal of the Optical Society of America B</div><div><b>Published:</b> 2026-12-04</div><div><b>Categories:</b> Journal of the Optical Society of America B</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/josab.612405'>Abstract page</a></div></article></section></div>
+
+</main>
+<script>
+  (function () {
+    const expectedHash = window.READING_NOTES_PASSWORD_HASH || "";
+    const gate = document.getElementById("password-gate");
+    const content = document.getElementById("protected-content");
+    const form = document.getElementById("password-form");
+    const input = document.getElementById("site-password");
+    const error = document.getElementById("password-error");
+
+    async function sha256(value) {
+      const bytes = new TextEncoder().encode(value);
+      const digest = await crypto.subtle.digest("SHA-256", bytes);
+      return Array.from(new Uint8Array(digest))
+        .map((byte) => byte.toString(16).padStart(2, "0"))
+        .join("");
+    }
+
+    function unlock() {
+      gate.remove();
+      content.hidden = false;
+    }
+
+    if (localStorage.getItem("reading-notes-unlocked") === expectedHash) {
+      unlock();
+      return;
+    }
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      const enteredHash = await sha256(input.value);
+      if (enteredHash === expectedHash) {
+        localStorage.setItem("reading-notes-unlocked", expectedHash);
+        unlock();
+      } else {
+        error.textContent = "Wrong password.";
+        input.select();
+      }
+    });
+  }());
+</script>
+
+</body></html>
