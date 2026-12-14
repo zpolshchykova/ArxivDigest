@@ -59,7 +59,7 @@ def protect_archived_digests():
 
 
 def digest_label(path: Path, day: str) -> str:
-    return path.stem[len(day):].lstrip("_-") or "digest"
+    return path.stem[10:].lstrip("_-") or "digest"
 
 
 def is_rollout_week(day: str) -> bool:
@@ -77,7 +77,7 @@ def digest_links(files, day: str, compact: bool = False) -> str:
         f'<a href="digests/{html.escape(f.name)}">{html.escape(digest_label(f, day))}</a>'
         for f in files
     )
-    if is_rollout_week(day):
+    if any(is_weekly_digest(f) for f in files):
         prefix = "Weekly recap" if compact else "<span class='recap-label'>Weekly recap</span>"
         separator = " " if compact else "<br>"
         return f"{prefix}{separator}{links}"
@@ -145,7 +145,10 @@ def main():
         d = date.fromisoformat(m.group(1))
         if d >= WEEKLY_ROLLOUT and not is_weekly_digest(f):
             continue
-        by_date[m.group(1)].append(f)
+        text = f.read_text(encoding="utf-8", errors="replace")
+        period = re.search(r"Showing papers published from (\d{4}-\d{2}-\d{2}) through (\d{4}-\d{2}-\d{2})", text)
+        calendar_day = period.group(2) if period else m.group(1)
+        by_date[calendar_day].append(f)
 
     dates = sorted(by_date.keys(), reverse=True)
     calendar_html = build_calendar(by_date)
