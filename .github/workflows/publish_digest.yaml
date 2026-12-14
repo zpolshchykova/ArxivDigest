@@ -2,8 +2,8 @@ name: Weekly digest to GitHub Pages
 
 on:
   schedule:
-    # 13:25 UTC every Monday. The run covers the previous Monday-Sunday week.
-    - cron: "25 13 * * 1"
+    # Sunday evening UTC, ready for Monday morning.
+    - cron: "25 22 * * 0"
   workflow_dispatch:
     inputs:
       start_date:
@@ -67,10 +67,9 @@ jobs:
             mapfile -t target_ranges < <(python - <<'PY'
           from datetime import datetime, timedelta, timezone
           today = datetime.now(timezone.utc).date()
-          this_monday = today - timedelta(days=today.weekday())
-          previous_monday = this_monday - timedelta(days=7)
-          previous_sunday = this_monday - timedelta(days=1)
-          print(f"{previous_monday.isoformat()} {previous_sunday.isoformat()}")
+          last_sunday = today - timedelta(days=(today.weekday() + 1) % 7)
+          monday = last_sunday - timedelta(days=6)
+          print(f"{monday.isoformat()} {last_sunday.isoformat()}")
           PY
           )
           fi
