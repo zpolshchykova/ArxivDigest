@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>Weekly reading notes</title>
+
+<style>
+  body { font-family: Georgia, serif; max-width: 1180px; margin: 2rem auto; padding: 0 1rem; color: #1c1c1c; background: #f7f7f5; }
+  h1 { font-size: 1.8rem; margin-bottom: 0.4rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  h3 { font-family: Helvetica, Arial, sans-serif; font-size: 0.95rem; margin: 0 0 0.8rem; color: #333; }
+  h3 span { color: #777; font-weight: 400; }
+  a { color: #245c7a; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .digest-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; align-items: start; margin-top: 1rem; }
+  .source-column { min-width: 0; }
+  .paper-card { margin: 0 0 0.85rem; padding: 0.8rem; border: 1px solid #d8d8d2; border-radius: 8px; background: #fff; line-height: 1.45; overflow-wrap: anywhere; }
+  .paper-title { font-size: 1rem; line-height: 1.35; margin-bottom: 0.25rem; }
+  .source-published .paper-card { border-left: 4px solid #4a8e9f; }
+  .source-arxiv .paper-card { border-left: 4px solid #8b8f73; }
+  @media (max-width: 860px) {
+    body { margin-top: 1rem; }
+    .digest-grid { grid-template-columns: 1fr; }
+  }
+</style>
+
+
+<style>
+  #password-gate {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: grid;
+    place-items: center;
+    background: #f7f7f4;
+    color: #1c1c1c;
+    padding: 1rem;
+  }
+  #password-gate form {
+    width: min(100%, 22rem);
+    border: 1px solid #d8d8d2;
+    background: #fff;
+    padding: 1rem;
+  }
+  #password-gate label {
+    display: block;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 0.8rem;
+    margin-bottom: 0.35rem;
+    color: #555;
+  }
+  #password-gate input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.55rem;
+    border: 1px solid #bbb;
+    font: inherit;
+  }
+  #password-gate button {
+    margin-top: 0.7rem;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #333;
+    background: #222;
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+  }
+  #password-error {
+    min-height: 1.2rem;
+    margin: 0.6rem 0 0;
+    color: #9b1c1c;
+    font-size: 0.9rem;
+  }
+</style>
+<script>
+  window.READING_NOTES_PASSWORD_HASH = "51c4a2fa06c7e102dcdf4b2726e06eec11155a02dcbbf45adcc2bae4b5dc3c71";
+</script>
+
+</head>
+<body>
+
+<div id="password-gate">
+  <form id="password-form">
+    <label for="site-password">Password</label>
+    <input id="site-password" type="password" autocomplete="current-password" autofocus>
+    <button type="submit">Enter</button>
+    <p id="password-error" aria-live="polite"></p>
+  </form>
+</div>
+<main id="protected-content" hidden>
+
+<h1>Personalized Research Digest</h1>
+<h2>config_physics.yaml</h2><div><i>Showing papers published from 2026-12-21 through 2026-12-27 UTC. Base threshold = 7.</i></div><div style='margin-top:6px; color:#a00;'><b>No papers exceeded the relevance threshold (7) for this run. Showing 15 keyword-ranked papers instead.</b></div><div class='digest-grid'><section class='source-column source-arxiv'><h3>arXiv preprints <span>11</span></h3><article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.36705.pdf'>Integrated Phase Locking of Squeezed Light</a></div><div><b>Authors:</b> Tummas Napoleon Arge, Odiel Hooybergs, Michelle Schweizer, Iven F. Welp, Hiroko Tomoda, Jost Kellner, Peter Clements, Robert J. Chapman, Rachel Grange</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-22</div><div><b>Categories:</b> quant-ph, physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.36705'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.38320.pdf'>Spectrally multiplexed and scalable sources of pure single photons in thin-film lithium niobate</a></div><div><b>Authors:</b> Jiayu Yang, C. J. Xin, Donald Witt, Tong Ge, Matthew Yeh, Shengyuan Lu, Nicholas Townsend, Chang Jin, Yunxiang Song, Letícia S. Magalhães, Andrea Cordaro, Xinrui Zhu, Jack H. Lichtman, Arthur McClelland, Amirhassan Shams-Ansari, Michael G. Raymer, Brian J. Smith, Neil Sinclair, Marko Lončar</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-23</div><div><b>Categories:</b> quant-ph, physics.app-ph, physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.38320'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.34274.pdf'>Self-similar Pulse Amplification in Photonic Integrated Circuits</a></div><div><b>Authors:</b> Xuan Yang, Zheru Qiu, Xurong Li, Yichi Zhang, Jiale Sun, Xinru Ji, Zihan Li, Nikolai Kuznetsov, Grigorii Likhachev, Jiachen Cai, Yanwu Liu, Sachin Verlekar, Ulrich Kentsch, Tobias J. Kippenberg</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-21</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.34274'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.40987.pdf'>Geometric-phase-induced breakdown of microresonators at fiber intersections</a></div><div><b>Authors:</b> M. Sumetsky</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-24</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.40987'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.35712.pdf'>Nanophotonic Squeezers and High-bandwidth Photodetectors for Ultrafast Quantum Computation</a></div><div><b>Authors:</b> Michael S. Bullock, Parash Thapalia, Mohammadhassan Maghsoudian, Aditya Tripathi, Kazuki Hirota, Pooja Kulkarni, Jaber Balalhabashi, Robert Kwolek, Xiangwen Guo, Shion Eto, Rintaro Tsuchida, Andreas Beling, Sasan Fathpour, Rajveer Nehra</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-21</div><div><b>Categories:</b> quant-ph, physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.35712'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.40240.pdf'>Progress in Electrically Driven Quantum Dot Photon Sources</a></div><div><b>Authors:</b> Nicolas Schwaller, Max Meunier, Sahil D. Patel, Nicholas Lewis, Sean Doan, Tomohiro Kitamura, Christopher L. Smallwood, Galan Moody, Shigeru Nakagawa</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-24</div><div><b>Categories:</b> quant-ph, cond-mat.mes-hall, physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.40240'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.38881.pdf'>Mode Mixing Method for Multimode Interferometer: Noise Spikes, Inverse Design of Reflection Echo Suppression</a></div><div><b>Authors:</b> Denis Karpov</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-23</div><div><b>Categories:</b> physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.38881'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.34205.pdf'>Angle-robust, helicity-selective second-harmonic generation in 3R-MoS$_2$ chiral flatband metasurfaces</a></div><div><b>Authors:</b> Jin Zhang, Huifu Qiu, Xinyao Wu, Yangguang Xing, Jingyi Chen, Meibao Qin, Tingting Liu, Shuyuan Xiao</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-21</div><div><b>Categories:</b> physics.optics, physics.app-ph</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.34205'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.40739.pdf'>Coherence-Induced Entanglement in Ideal Dicke Superradiance</a></div><div><b>Authors:</b> Stephan Hartmann</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-24</div><div><b>Categories:</b> quant-ph, physics.atom-ph, physics.optics</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.40739'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.39614.pdf'>Enhanced Fluorescence using 2D hBN-Photonic Crystals for Single-Molecule Detection</a></div><div><b>Authors:</b> Isabelle Block, Daria Orekhova, Lucas Norder, Kenji Watanabe, Takashi Taniguchi, Richard A. Norte, Sabina Caneva</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-23</div><div><b>Categories:</b> physics.optics, cond-mat.mes-hall</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.39614'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://arxiv.org/pdf/2612.39057.pdf'>Bright intensity-squeezed quantum light from perovskite quantum dots at room temperature</a></div><div><b>Authors:</b> Leon G. Feld, Viktoriia Morad, Maksym V. Kovalenko, Gabriele Raino</div><div><b>Source:</b> arXiv preprint</div><div><b>Published:</b> 2026-12-23</div><div><b>Categories:</b> physics.optics, cond-mat.mtrl-sci</div><div style='margin-top: 6px;'><a href='https://arxiv.org/abs/2612.39057'>Abstract page</a></div></article></section>
+<section class='source-column source-published'><h3>Published papers <span>4</span></h3><article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/optica.613272'>Hz-resolution terahertz signal analyzer based on a photonic integrated circuit</a></div><div><b>Authors:</b> Aleksei Gaier, Jiawen Liu, Ekaterina Mironova, Gabriel Jülg, Ileana-Cristina Benea-Chelmus</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optica</div><div><b>Published:</b> 2026-12-22</div><div><b>Categories:</b> Optica</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/optica.613272'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1117/1.ap.9.1.016015'>Sub-0.1 V·cm modulation efficiency barium titanate-on-silicon heterogeneously integrated modulator</a></div><div><b>Authors:</b> Shihuan Ran, Yuyao Guo, Liangjun Lu, Jianping Chen, Linjie Zhou</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Advanced Photonics</div><div><b>Published:</b> 2026-12-27</div><div><b>Categories:</b> Advanced Photonics</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1117/1.ap.9.1.016015'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/ol.623929'>Photo-generated terahertz beam steering based on chirped periodically poled lithium niobate</a></div><div><b>Authors:</b> Sen Wang, Xiaofei Ma, Herui Gong, Luyang Du, Chong Sheng, Shining Zhu, Hui Liu</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Letters</div><div><b>Published:</b> 2026-12-24</div><div><b>Categories:</b> Optics Letters</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/ol.623929'>Abstract page</a></div></article>
+<article class='paper-card'><div class='paper-title'><b>Title:</b> <a href='https://doi.org/10.1364/oe.624116'>Deterministic preparation of high-dimensional nonlocal entangled states</a></div><div><b>Authors:</b> Zhi-Jin Yang, Hua-Jie Wang, Shi-Wei Deng, Fang-Fang Du</div><div><b>Source:</b> Published article</div><div><b>Venue:</b> Optics Express</div><div><b>Published:</b> 2026-12-24</div><div><b>Categories:</b> Optics Express</div><div style='margin-top: 6px;'><a href='https://doi.org/10.1364/oe.624116'>Abstract page</a></div></article></section></div>
+
+</main>
+<script>
+  (function () {
+    const expectedHash = window.READING_NOTES_PASSWORD_HASH || "";
+    const gate = document.getElementById("password-gate");
+    const content = document.getElementById("protected-content");
+    const form = document.getElementById("password-form");
+    const input = document.getElementById("site-password");
+    const error = document.getElementById("password-error");
+
+    async function sha256(value) {
+      const bytes = new TextEncoder().encode(value);
+      const digest = await crypto.subtle.digest("SHA-256", bytes);
+      return Array.from(new Uint8Array(digest))
+        .map((byte) => byte.toString(16).padStart(2, "0"))
+        .join("");
+    }
+
+    function unlock() {
+      gate.remove();
+      content.hidden = false;
+    }
+
+    if (localStorage.getItem("reading-notes-unlocked") === expectedHash) {
+      unlock();
+      return;
+    }
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+      const enteredHash = await sha256(input.value);
+      if (enteredHash === expectedHash) {
+        localStorage.setItem("reading-notes-unlocked", expectedHash);
+        unlock();
+      } else {
+        error.textContent = "Wrong password.";
+        input.select();
+      }
+    });
+  }());
+</script>
+
+</body></html>
